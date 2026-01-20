@@ -1,0 +1,114 @@
+
+body {
+    cursor: url(img/martyballmouse.png), auto;
+    background-image: url("https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2p3eDVrdXIxcDBkZXlpMHpxam11Z2R3d2htODhvNnBjZXpkczNsOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/uS3NqHLOmjk8raLcOC/giphy.gif"); /* Replace with your GIF's path/URL */
+    background-repeat: no-repeat; 
+    background-size:cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+}
+h1{
+   font-family: "gill-sans-nova-condensed", sans-serif;
+font-weight: 700;
+font-style: normal;
+font-size:180px;
+color:orangered;
+text-align:center;
+animation: glow 1s ease-in-out infinite alternate;
+}
+
+p{
+   font-family: "gill-sans-nova-condensed", sans-serif;
+font-weight: 700;
+font-style: normal;
+font-size:40px;
+color:orangered;
+text-align:center;
+animation: glow 1s ease-in-out infinite alternate;
+}
+button{
+   font-family: "gill-sans-nova-condensed", sans-serif;
+font-weight: 700;
+font-style: normal;
+font-size:140px;
+position:relative;
+left:25%;
+color:orangered;
+text-align:center;
+align-items: center;
+animation: glow 1s ease-in-out infinite alternate;
+}
+
+
+.box1{
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWllb204MWt6bGJ0MGEzc2plcGZ2Z2J2ODlhOWJzZ3dhNThsOGJrbCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xdEv21ukoI6E8V98NQ/giphy.gif");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+    background-color:orangered;
+    border:15px white;
+}
+.box2{
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNG5ranpqdTVjeHJsMDFuMDh4d2p3cGZ0cDNweDdzcmZyaGJuOHRwaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1XJnU7o79F6u0dzBsm/giphy.gif");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+    background-color:orangered;
+    border:15px white;
+}
+.box3{
+    background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2xrNG5zMnM2YXhsN3oyaWR6OGprdnd0Y3RoajVpcXQybWltZTE1byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/s9DpfUXbgPJoeONH9o/giphy.gif");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+    background-color:orangered;
+    border:15px white;
+}
+.box4{
+    background-image: url("https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExOW1qMThmZDdwYWFqOHY3cjlyeHVnOXozeWkzeTVoYjExZ2IzZXk3eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PiKX4SH9ypAwTlNJWD/giphy.gif");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+    background-color:orangered;
+    border:15px white;
+}
+.box5{
+     background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNXd6dndyN25lMzNlMWRhcnIwdTF1OG5iMWJpZDFlcTB6czNpbDU2aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/x6Aw7pNMU4tf2XN9i1/giphy.gif");
+    background-size:cover;
+    background-position:center;
+    width: 500px;
+    height:500px;
+    position:relative;
+    left:33%;
+    justify-content:space-around;
+  align-items: center;
+    background-color:orangered;
+    border:15px white;
+}
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff, 0 0 20px yellowgreen, 0 0 30px yellow, 0 0 40px orange;
+  }
+  to {
+    text-shadow: 0 0 20px orangered, 0 0 30px orange, 0 0 40px yellow, 0 0 50px yellowgreen;
+} }
